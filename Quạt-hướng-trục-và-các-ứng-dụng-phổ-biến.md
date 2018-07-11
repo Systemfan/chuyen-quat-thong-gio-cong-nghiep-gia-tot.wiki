@@ -27,6 +27,6 @@ Các vật liệu được sử dụng trong thiết kế các quạt hướng t
 Hy vọng với những thông tin System Fan Việt Nam vừa cung cấp sẽ cho bạn cái nhìn tổng quan hơn về loại quạt hướng trục này. Tự hào là doanh nghiệp hàng đầu trong lĩnh vực sản xuất và cung cấp các loại quạt công nghiệp như [quạt ly tâm chịu nhiệt](https://systemfan.vn/quat-ly-tam), quạt hướng trục và [thiết bị xử lý công nghiệp](https://systemfan.vn/may-he-thong-hut-loc-bui) chất lượng với công nghệ sản xuất hiện đại bậc nhất thế giới.
 
 System Fan Việt Nam
-Website: systemfan.vn
-Hotline: 0888.318.886
-Địa chỉ: Biệt thự NV11, KĐT Mễ Trì Hạ, Phường Mễ Trì, quận Nam Từ Liêm, Hà Nội.
+* Website: [systemfan.vn](https://systemfan.vn/)
+* Hotline: 0888.318.886
+* Địa chỉ: Biệt thự NV11, KĐT Mễ Trì Hạ, Phường Mễ Trì, quận Nam Từ Liêm, Hà Nội.
