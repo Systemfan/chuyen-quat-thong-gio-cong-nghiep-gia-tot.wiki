@@ -2,7 +2,7 @@ Quạt thông gió công nghiệp là dòng sản phẩm được ứng dụng k
 
 Với vai trò giúp không gian nhà xưởng, xí nghiệp, nhà máy luôn thông thoáng, giúp cải thiện môi trường làm việc cho người lao động đồng thời đem lại năng suất lao động cao nhất, quạt thông gió ngày càng được sử dụng rộng rãi cho rất nhiều công trình. Dưới đây là một vài ưu điểm của dòng quạt này nhé.
 
-![](https://bizweb.dktcdn.net/thumb/grande/100/291/312/files/quat-huong-truc-hon-hop-truyen-dong-gian-tiep-sai-c.jpg)
+![](https://bizweb.dktcdn.net/thumb/large/100/291/312/files/quat-huong-truc-hai-cap-toc-do-truyen-dong-truc-tiep-sadc-cno.jpg?v=1536035540153)
 
 Lưu lượng lớn, áp lực cao: Đa phần các dòng quạt công nghiệp này đều có công suất hoạt động cực lớn nhằm đưa không khí oi nóng, khói bụi, hóa chất độc hại bên trong ra ngoài và đưa không khí thiên nhiên trong lành, mát mẻ vào không gian lắp đặt.
 
@@ -28,7 +28,7 @@ Sử dụng trong làm mát nhà kính và các trang trại chăn nuôi; sử d
 
 Một vài thông tin vừa cung cấp ở trên hy vọng đã cung cấp sơ lược về đặc điểm và ứng dụng của quạt thông gió công nghiệp hiện nay. Liên hệ ngay với chúng tôi nếu bạn cần tư vấn và hỗ trợ chọn **[mua quạt thông gió công nghiệp](https://systemfan.vn/quat-cong-nghiep)** có công suất, lưu lượng phù hợp với mục đích sử dụng và mức giá hợp lý nhất. Chúc bạn thành công!
 
-Tham khảo thêm các sản phẩm khác tại đây như: **[quạt ly tâm](https://systemfan.vn/quat-ly-tam)**, **[quạt hướng trục]**(https://systemfan.vn/quat-huong-truc), **[hệ thống hút lọc bụi](https://systemfan.vn/may-he-thong-hut-loc-bui)**, **[máy hút bụi túi vải](https://systemfan.vn/may-hut-bui-di-dong)** hoặc các model khác để lựa chọn cho mình sản phẩm thích hợp nhất.
+Tham khảo thêm các sản phẩm khác tại đây như: **[quạt ly tâm](https://systemfan.vn/quat-ly-tam)**, **[quạt hướng trục](https://systemfan.vn/quat-huong-truc)**, **[hệ thống hút lọc bụi](https://systemfan.vn/may-he-thong-hut-loc-bui)**, **[máy hút bụi túi vải](https://systemfan.vn/may-hut-bui-di-dong)** hoặc các model khác để lựa chọn cho mình sản phẩm thích hợp nhất.
 
 CÔNG TY TNHH SYSTEM FAN VIỆT NAM
 * VPGD: Biệt thự NV11, KĐT Mễ Trì Hạ, Phường Mễ Trì, quận Nam Từ Liêm, Hà Nội.
