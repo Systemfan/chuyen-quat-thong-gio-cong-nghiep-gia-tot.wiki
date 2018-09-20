@@ -28,11 +28,11 @@ Sử dụng trong làm mát nhà kính và các trang trại chăn nuôi; sử d
 
 Một vài thông tin vừa cung cấp ở trên hy vọng đã cung cấp sơ lược về đặc điểm và ứng dụng của quạt thông gió công nghiệp hiện nay. Liên hệ ngay với chúng tôi nếu bạn cần tư vấn và hỗ trợ chọn **[mua quạt thông gió công nghiệp](https://systemfan.vn/quat-cong-nghiep)** có công suất, lưu lượng phù hợp với mục đích sử dụng và mức giá hợp lý nhất. Chúc bạn thành công!
 
-Tham khảo thêm các sản phẩm khác tại đây như: **[quạt ly tâm](https://systemfan.vn/quat-ly-tam)**, [quạt hướng trục](https://systemfan.vn/quat-huong-truc), **[hệ thống hút lọc bụi](https://systemfan.vn/may-he-thong-hut-loc-bui)**, **[máy hút bụi túi vải](https://systemfan.vn/may-hut-bui-di-dong)** hoặc các model khác để lựa chọn cho mình sản phẩm thích hợp nhất.
+Tham khảo thêm các sản phẩm khác tại đây như: **[quạt ly tâm](https://systemfan.vn/quat-ly-tam)**, **[quạt hướng trục]**(https://systemfan.vn/quat-huong-truc), **[hệ thống hút lọc bụi](https://systemfan.vn/may-he-thong-hut-loc-bui)**, **[máy hút bụi túi vải](https://systemfan.vn/may-hut-bui-di-dong)** hoặc các model khác để lựa chọn cho mình sản phẩm thích hợp nhất.
 
 CÔNG TY TNHH SYSTEM FAN VIỆT NAM
-VPGD: Biệt thự NV11, KĐT Mễ Trì Hạ, Phường Mễ Trì, quận Nam Từ Liêm, Hà Nội.
-Nhà máy sản xuất: Cụm công nghiệp Long Xuyên – Kinh Môn – Hải Dương
-Hotline: 0888.318.886
-Website: https://systemfan.vn/
-Email: systemfan.vn@gmail.com
+* VPGD: Biệt thự NV11, KĐT Mễ Trì Hạ, Phường Mễ Trì, quận Nam Từ Liêm, Hà Nội.
+* Nhà máy sản xuất: Cụm công nghiệp Long Xuyên – Kinh Môn – Hải Dương
+* Hotline: 0888.318.886
+* Website: https://systemfan.vn/
+* Email: systemfan.vn@gmail.com
